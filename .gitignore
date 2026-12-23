@@ -14,3 +14,5 @@ token*.json
 .DS_Store
 .vscode/
 .idea/
+
+!.env.example
