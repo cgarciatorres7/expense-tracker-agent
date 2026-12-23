@@ -1,0 +1,16 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+credentials*.json
+token*.json
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
