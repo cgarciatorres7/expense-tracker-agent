@@ -4,9 +4,7 @@ import os
 
 
 load_dotenv()
-ANTHROPIC_API_KEY = os.getenv('DATABASE_URL')
-
-from litellm import completion
+ANTHROPIC_API_KEY = os.getenv('ANTHROPIC_API_KEY')
 
 def query_lm(messages: list[dict[str, str]]) -> str:
     response = completion(
