@@ -2,6 +2,9 @@ from litellm import completion
 from dotenv import load_dotenv
 import os
 
+# this is a manual file for learning, do not modify.
+# Check the other agent file for reference
+
 
 load_dotenv()
 ANTHROPIC_API_KEY = os.getenv('ANTHROPIC_API_KEY')
