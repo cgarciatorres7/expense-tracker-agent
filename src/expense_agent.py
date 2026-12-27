@@ -30,7 +30,7 @@ from litellm import completion
 from pydantic import BaseModel, ValidationError
 
 load_dotenv()
-MODEL = os.getenv("EXPENSE_MODEL", "anthropic/claude-sonnet-5")
+MODEL = os.getenv("EXPENSE_MODEL", "anthropic/claude-haiku-5-5")
 MAX_ATTEMPTS = 2
 
 CATEGORIES = (
